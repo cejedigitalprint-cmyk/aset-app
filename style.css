@@ -1,0 +1,117 @@
+    @media (max-width: 1024px) {
+      .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .twocol { grid-template-columns: 1fr; }
+      .dashboard-insights { grid-template-columns: 1fr; }
+    }
+        @media (max-width: 768px) {
+      .app { display: block; }
+      .sidebar { position: fixed; z-index: 40; left: -270px; top: 0; bottom: 0; width: 255px; transition: left 0.25s ease; box-shadow: 10px 0 30px rgba(0,0,0,0.3); }
+      .sidebar.open { left: 0; }
+      .mobilemenu { display: inline-flex; font-size: 18px; padding: 8px 12px; }
+      .topbar { height: 64px; padding: 0 14px; }
+      .topbar h1 { font-size: 16px; }
+      .topright .pill { display: none; }
+      .content { padding: 16px 14px 40px; }
+      .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .stat { padding: 14px; }
+      .stat .value { font-size: 17px; }
+      .pagehead { flex-direction: column; align-items: stretch; }
+      .pagehead .btn { justify-content: center; }
+      .formgrid { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .search { min-width: 0; max-width: none; flex: 1; }
+      .toolbar { width: 100%; }
+      .panelhead { flex-direction: column; align-items: flex-start; }
+      .sidebarback { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.5); backdrop-filter: blur(2px); z-index: 30; }
+      .sidebarback.show { display: block; }
+    }
+    @media (max-width: 420px) {
+      .cards { grid-template-columns: 1fr; }
+    }
+
+    /* LUXURY MODERN FINISH */
+    body { letter-spacing:.01em; background:radial-gradient(ellipse at 90% 0%, color-mix(in srgb, var(--blue) 8%, transparent), transparent 34%), var(--bg); }
+    .sidebar { width:264px; padding:25px 16px 18px; background:linear-gradient(165deg,var(--nav),color-mix(in srgb,var(--nav) 84%,#26344c)); border-right:1px solid rgba(255,255,255,.06); }
+    .brand { padding:5px 10px 30px; }
+    .brandmark { width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,var(--blue),#f1d69b);color:#182235;box-shadow:0 8px 22px color-mix(in srgb,var(--blue) 28%,transparent); }
+    .brand b { letter-spacing:1.15px;font-size:15px; }
+    .navlabel { color:color-mix(in srgb,#aab6c8 75%,var(--blue));padding:17px 13px 8px;letter-spacing:1.6px; }
+    .nav { border:1px solid transparent;border-radius:12px;padding:12px 14px;margin:3px 0;color:#cbd5e1; }
+    .nav.active { background:linear-gradient(100deg,var(--blue),var(--blue2));color:#fff;border-color:rgba(255,255,255,.12);box-shadow:0 8px 20px color-mix(in srgb,var(--blue) 22%,transparent); }
+    .main { min-height:100vh; }
+    .topbar { height:78px;padding:0 30px;background:color-mix(in srgb,var(--panel) 91%,transparent);backdrop-filter:blur(16px); }
+    .topbar h1 { font-size:20px;letter-spacing:-.35px; }
+    .topbar p { color:var(--muted); }
+    .content { padding:28px 30px 54px; }
+    .pagehead { margin-bottom:24px; }
+    .pagehead h2 { font-size:24px;letter-spacing:-.55px; }
+    .btn { border-radius:11px;padding:10px 15px;box-shadow:0 2px 5px rgba(15,23,42,.035); }
+    .btn.primary { background:linear-gradient(110deg,var(--blue),var(--blue2));border-color:var(--blue2);color:#fff;box-shadow:0 7px 17px color-mix(in srgb,var(--blue) 22%,transparent); }
+    .cards { gap:17px; }
+    .stat { border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:18px;padding:20px 21px;box-shadow:var(--shadow); }
+    .stat .label { letter-spacing:.85px;font-size:10px; }
+    .stat .value { font-size:26px;letter-spacing:-.7px; }
+    .panel { border-radius:18px;box-shadow:var(--shadow); }
+    .panelhead { padding:18px 21px; }
+    .panelhead h3 { letter-spacing:-.2px; }
+    th { background:color-mix(in srgb,var(--bg) 75%,var(--panel)); }
+    .theme-bar { display:flex;align-items:center;gap:8px;padding:5px 9px;border:1px solid var(--line);border-radius:12px;background:var(--panel); }
+    .theme-label { font-size:11px;font-weight:800;color:var(--muted);padding:0 3px;white-space:nowrap; }
+    .theme-select { min-width:145px;border:0;outline:0;background:transparent;color:var(--ink);font:700 11px/1.4 inherit;padding:5px 4px;cursor:pointer; }
+    .theme-select option { color:#182235;background:#fff; }
+    .pill { background:color-mix(in srgb,#10b981 12%,var(--panel));color:#0b9a6b;border-color:color-mix(in srgb,#10b981 35%,var(--line)); }
+    .modalbox { border-radius:22px; }
+    .field input,.field select,.field textarea { border-radius:11px; }
+    .note { border-color:color-mix(in srgb,var(--blue) 45%,var(--line));border-left:3px solid var(--blue); }
+    @media (max-width:768px) {
+      .sidebar { width:264px; }
+      .topbar { padding:0 14px; }
+      .content { padding:17px 14px 40px; }
+      .theme-label { display:none; }
+      .theme-select { min-width:112px;max-width:125px; }
+    }
+
+  
+    /* CEJE PRINT V5.0 - SIDEBAR COMPATIBILITY FOR OLDER BROWSERS */
+    /* Gunakan warna solid agar sidebar tetap terbaca pada Chrome lama/Windows 7. */
+    .sidebar {
+      background: #111827 !important;
+      color: #f1f5f9 !important;
+      border-right: 1px solid #263449 !important;
+    }
+    .sidebar .brand b { color: #ffffff !important; }
+    .sidebar .brand small { color: #cbd5e1 !important; }
+    .sidebar .navlabel { color: #cbd5e1 !important; opacity: 1 !important; }
+    .sidebar .nav { color: #e5e7eb !important; background: transparent; }
+    .sidebar .nav:hover { background: #253047 !important; color: #ffffff !important; }
+    .sidebar .nav.active {
+      background: #98702d !important;
+      color: #ffffff !important;
+      border-color: #b88a3b !important;
+    }
+    .sidebar .nav .ico { color: #e5e7eb !important; }
+    .sidebar .sidefoot { color: #cbd5e1 !important; border-top-color: #374151 !important; }
+
+  
+    .allocation-row .field.full { grid-column:1/-1; }
+    .allocation-done{background:#e5f5eb!important;color:#176b3a!important;border:1px solid #a8ddba!important;font-weight:800!important;}
+    .allocation-done:before{content:'● ';color:#16834a;}
+    @media(max-width:768px){.allocation-row{grid-template-columns:1fr!important;}}
+
+    /* LOGIN & MULTI-CABANG */
+    .login-screen { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; background:radial-gradient(ellipse at 85% 10%, color-mix(in srgb, var(--blue) 14%, transparent), transparent 42%), var(--bg); }
+    .login-card { width:min(420px, 100%); background:var(--panel); border:1px solid var(--line); border-top:4px solid var(--blue); border-radius:22px; padding:30px 28px; box-shadow:var(--shadow); }
+    .login-brand { display:flex; align-items:center; gap:14px; margin-bottom:22px; }
+    .login-brand .brandmark { width:50px; height:50px; border-radius:15px; display:flex; align-items:center; justify-content:center; font-weight:900; font-size:18px; background:linear-gradient(135deg,var(--blue),#f1d69b); color:#182235; }
+    .login-brand h2 { margin:0; font-size:20px; letter-spacing:.5px; }
+    .login-brand p { margin:2px 0 0; font-size:12px; color:var(--muted); }
+    .user-chip { display:inline-flex; align-items:center; gap:6px; padding:6px 10px; border-radius:10px; border:1px solid var(--line); background:var(--panel); font-size:12px; font-weight:700; color:var(--ink); }
+    .role-badge { font-size:10px; font-weight:800; padding:2px 7px; border-radius:999px; letter-spacing:.5px; background:var(--blue-soft); color:var(--blue2); border:1px solid color-mix(in srgb, var(--blue) 40%, var(--line)); }
+    .branch-badge { font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px; background:color-mix(in srgb, var(--blue) 12%, var(--panel)); color:var(--ink); border:1px solid var(--line); white-space:nowrap; }
+    .brandmark { overflow:hidden; }
+    .brandmark.has-logo { background:#ffffff !important; padding:3px; }
+    .brandmark img { width:100%; height:100%; object-fit:contain; display:block; border-radius:inherit; }
+    .logo-picker { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+    .logo-preview-box { width:62px; height:62px; border-radius:14px; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; overflow:hidden; background:#ffffff; color:#182235; font-weight:900; flex-shrink:0; }
+    .logo-preview-box img { width:100%; height:100%; object-fit:contain; display:block; }
+  
